@@ -1,0 +1,12 @@
+.video-main {
+  height: 200px;
+}
+
+.video-sub {
+  height: 100px;
+}
+
+/* user カメラは左右反転して表示します。 */
+.mirrored {
+  transform: scaleX(-1);
+}
